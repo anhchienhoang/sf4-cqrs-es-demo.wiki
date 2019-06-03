@@ -11,4 +11,5 @@ Value objects should be immutable:[3] this is required for the implicit contract
 Value objects are among the building blocks of DDD. (Wiki)
 
 https://en.wikipedia.org/wiki/Value_object
+
 https://martinfowler.com/bliki/ValueObject.html
