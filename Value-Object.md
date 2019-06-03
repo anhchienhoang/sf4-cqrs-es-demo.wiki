@@ -17,3 +17,5 @@ https://martinfowler.com/bliki/ValueObject.html
 ## In this project:
 
 https://github.com/anhchienhoang/sf4-cqrs-es-demo/blob/master/src/SfCQRSDemo/Model/Product/ImageId.php
+
+https://github.com/anhchienhoang/sf4-cqrs-es-demo/blob/master/src/SfCQRSDemo/Model/Product/ProductId.php
